@@ -1,0 +1,1 @@
+# TIKITOKO---Sederhana-Dlu-aja
